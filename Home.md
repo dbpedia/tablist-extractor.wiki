@@ -11,9 +11,11 @@ One for extracting data which are present in lists and another for extracting da
 in tables. These projects have different work-flows and employ different methods for
 extracting the information. So, the main objective of this project is to develop a single
 project which can extract lists data and tables data from wikipedia articles to form RDF Triples which can later be inserted in the Dbpedia dataset.
+
 To use this extractor even for a person with limited knowledge of the project, a GUI is
 developed so that we can walk them through the steps of extraction for forming appropriate
 triples.
 
 ## Architecture
 
+![](https://github.com/dbpedia/tablist-extractor/wiki/images/arch.jpg)
