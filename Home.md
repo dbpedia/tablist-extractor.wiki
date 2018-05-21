@@ -16,7 +16,7 @@ To use this extractor even for a person with limited knowledge of the project, a
 developed so that we can walk them through the steps of extraction for forming appropriate
 triples.
 
-*The detailed progress report of my work and contributions (GSoC'18), can be found **[here](https://github.com/dbpedia/list-extractor/wiki/GSoC-18---Progress-Report)**. *
+*The detailed progress report of my work and contributions (GSoC'18), can be found **[here](https://github.com/dbpedia/tablist-extractor/wiki/GSoC-18---Progress-Report)**. 
 
 ## Architecture
 
