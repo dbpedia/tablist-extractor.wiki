@@ -23,5 +23,12 @@ Analysed the working of both the projects i.e, list-extractor and table-extracto
 
 * **[21-22 May]:** Fused both the parsers and stored the parsed information in json format. Added some log statements during the parsing phase. 
 * **[23-24 May]:** Writing parse information iteratively into file in chunks so as not to utilise more memory.
-* **[25-26 May]:** Analysed the dictionary structures of both the extractors and thier usage. Examined different possible common dictionay structures and finalised one structure after discussing with mentors.
+* **[25-26 May]:** Analysed the dictionary structures of both the extractors and their usage. Examined different possible common dictionary structures and finalised one structure after discussing with mentors.
 * In next week I will be fusing the dictionaries so that both extractors can make use of a single dictionary format.
+
+#### Week3 (28th May - 3rd Jun):
+
+* **[30-31 May]:** Came up with an idea of implementing the fused mapping process. Analysed all the present mappers of list extractors to merge into one generalised mapper. 
+* **[1 Jun]:** Migrated both dictionary's data into a single dictionary. Some mappers present in `mapper.py` of list extractor are migrated to `custom_mappers.json` file. For eg. `map_carrer`, `map_band_members`, `map_programs_offered`, `map_other_person_details`.
+* **[2-3 Jun]:** Mapping the sections and headers with respect to the new dictionary format and storing these ontology mappings in a file `domain_explorer/domain_settings.py`. This would be helpful in editing ontology mappings or adding new ones which are absent in the actual dictionary.
+* Next, I will be working on updating the ontology mappings as edited by the user in `domain_settings.py` and form rdf triples.
