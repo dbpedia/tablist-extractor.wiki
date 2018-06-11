@@ -32,3 +32,14 @@ Analysed the working of both the projects i.e, list-extractor and table-extracto
 * **[1 Jun]:** Migrated both dictionary's data into a single dictionary. Some mappers present in `mapper.py` of list extractor are migrated to `custom_mappers.json` file. For eg. `map_carrer`, `map_band_members`, `map_programs_offered`, `map_other_person_details`.
 * **[2-3 Jun]:** Mapping the sections and headers with respect to the new dictionary format and storing these ontology mappings in a file `domain_explorer/domain_settings.py`. This would be helpful in editing ontology mappings or adding new ones which are absent in the actual dictionary.
 * Next, I will be working on updating the ontology mappings as edited by the user in `domain_settings.py` and form rdf triples.
+
+#### Week4 (4th Jun - 10th Jun):
+
+* **[5-6 Jun]:** Update the mapping rules in the actual dictionary after the user edits the mappings in domain_setting.py file. Also, removed output_format parameter as it is of lesser use in the context of tablist extractor.
+* **[7-8 Jun]:** Making the table extractor work on the new dictionary format for mappings and extraction process. Later serialize the RDF triples formed.
+* **[9-10 Jun]:** Making the list extractor work on the new dictionary format for mappings and extraction process. Later serialize the RDF triples formed.
+* In next week I will develop a GUI for the whole process.
+
+### Week5 (11th Jun - 17th Jun):
+
+* **[11 Jun]:** minor tweaks, added requirements.txt, updated readme and wiki.
