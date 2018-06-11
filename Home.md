@@ -22,6 +22,14 @@ triples.
 
 ![](https://github.com/dbpedia/tablist-extractor/wiki/images/arch.jpg)
 
+The extractor mainly consists of 3 steps:
+
+* **Exploring Phase:** The purpose of this phase is to surf over resources of domain chosen by user (single resource, or a whole domain) and collect every list's and table's sections/headers met during its work. Then it prints in a output file ( `domain_settings.py` in `domain_explorer` folder) that contains all list sections  and table's headers ( that are grouped to simplify user work). 
+
+* `domain_settings.py` consists of ontology mappings of all the required list's and table's sections/headers. On opening the file, we can see that each mapper has its own dictionary that has to be filled. You can observe that some fields are already filled. This means that `domainExplorer` has found that header in the dictionary or there exists a dbpedia property that has same name. User can add/edit the ontology mappings as required before actually extracting the RDF triples. After adding/editing mapping rules, we can start  with `domainExtractor` (that doesn't need any parameters).
+
+* **Extraction Phase:** During this phase, the mappings are updated in the actual dictionary as edited by the user in `domain_settings.py`. Then it analyzes all the lists, tables present in the wiki pages and selects appropriate mappers and maps the sections/headers present to form RDF triples which are later serialized into RDF graph.
+
 ## How to run tablist-extractor
 
 ### Exploring Phase
