@@ -40,6 +40,6 @@ Analysed the working of both the projects i.e, list-extractor and table-extracto
 * **[9-10 Jun]:** Making the list extractor work on the new dictionary format for mappings and extraction process. Later serialize the RDF triples formed.
 * In next week I will develop a GUI for the whole process.
 
-### Week5 (11th Jun - 17th Jun):
+#### Week5 (11th Jun - 17th Jun)(Evaluation Week):
 
 * **[11 Jun]:** minor tweaks, added requirements.txt, updated readme and wiki.
