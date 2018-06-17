@@ -43,3 +43,7 @@ Analysed the working of both the projects i.e, list-extractor and table-extracto
 #### Week5 (11th Jun - 17th Jun)(Evaluation Week):
 
 * **[11 Jun]:** minor tweaks, added requirements.txt, updated readme and wiki.
+* **[12 Jun]:** Added isbn mapper and alumni_professor mapper. Migrated mappings of alumni mapper to new dictionary .
+* **[13-14 Jun]:** Went through documentation and tutorials of PyQt software.
+* **[15 Jun]:** Designed the layout for the extraction process.
+* **[16-17 Jun]:** Implemented the execution of extraction process from the interface.
