@@ -47,3 +47,11 @@ Analysed the working of both the projects i.e, list-extractor and table-extracto
 * **[13-14 Jun]:** Went through documentation and tutorials of PyQt software.
 * **[15 Jun]:** Designed the layout for the extraction process.
 * **[16-17 Jun]:** Implemented the execution of extraction process from the interface.
+
+#### Week6 (18th Jun - 24th Jun):
+
+* **[19 - 20 Jun]:** Added another tab in the UI for utility functions helpful for extraction process. Designed layouts for accommodating all the utility functions.
+* **[21 Jun]:** Added functionality for adding and editing the custom_mappers.
+* **[22 Jun]:** Added functionality for adding and editing domains and their associated mappers, also now user can get list of all resources present in a domain.
+* **[23 Jun]:** Added functionality to check if an ontology exists in Dbpedia ontology set. 
+* **[24 Jun]:** Added form validation for various fields present in the GUI with error message.
