@@ -55,3 +55,9 @@ Analysed the working of both the projects i.e, list-extractor and table-extracto
 * **[22 Jun]:** Added functionality for adding and editing domains and their associated mappers, also now user can get list of all resources present in a domain.
 * **[23 Jun]:** Added functionality to check if an ontology exists in Dbpedia ontology set. 
 * **[24 Jun]:** Added form validation for various fields present in the GUI with error message.
+
+#### Week7 (25th Jun - 1st Jul):
+
+* **[27 Jun]:** In PyQt the contents are not dynamically resized by default. I Enabled dynamic resizing of GUI while the window shape is resized. Basically assigning proper defined layouts to all the contents.
+* **[28-29 Jun]:** As suggested, the contents of domain_settings.py are displayed in tree-view format in GUI.
+* **[30 Jun-1 Jul]:** Made only property column editable instead of all fields. Renamed the file settings.py to staticValues.py as suggested. Also, mappings migrated from table_extractor project consists of some redundant mappings (mappings of the format "section_name+ontology"), which are removed.
