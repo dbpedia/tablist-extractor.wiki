@@ -61,3 +61,26 @@ Analysed the working of both the projects i.e, list-extractor and table-extracto
 * **[27 Jun]:** In PyQt the contents are not dynamically resized by default. I Enabled dynamic resizing of GUI while the window shape is resized. Basically assigning proper defined layouts to all the contents.
 * **[28-29 Jun]:** As suggested, the contents of domain_settings.py are displayed in tree-view format in GUI.
 * **[30 Jun-1 Jul]:** Made only property column editable instead of all fields. Renamed the file settings.py to staticValues.py as suggested. Also, mappings migrated from table_extractor project consists of some redundant mappings (mappings of the format "section_name+ontology"), which are removed.
+
+#### Week8 (2nd Jul - 8th Jul):
+
+* Worked on the [issue](https://github.com/dbpedia/tablist-extractor/issues/2]) where it gives an error while executing the jsonpedia_wrapper.jar in jsonpedia_convert() of wikiParser.py line 323. Works well with java8 but throws an error with java9. The stack trace of the error is as follows:
+
+```
+Exception in thread "main" java.lang.NoClassDefFoundError: com/machinelinking/main/JSONpediaException
+ 	at java.lang.Class.getDeclaredMethods0(Native Method)
+ 	at java.lang.Class.privateGetDeclaredMethods(Class.java:2701)
+ 	at java.lang.Class.privateGetMethodRecursive(Class.java:3048)
+ 	at java.lang.Class.getMethod0(Class.java:3018)
+ 	at java.lang.Class.getMethod(Class.java:1784)
+ 	at sun.launcher.LauncherHelper.validateMainClass(LauncherHelper.java:544)
+ 	at sun.launcher.LauncherHelper.checkAndLoadMain(LauncherHelper.java:526)
+Caused by: java.lang.ClassNotFoundException: com.machinelinking.main.JSONpediaException
+ 	at java.net.URLClassLoader.findClass(URLClassLoader.java:381)
+ 	at java.lang.ClassLoader.loadClass(ClassLoader.java:424)
+ 	at java.lang.ClassLoader.loadClass(ClassLoader.java:357)
+ 	... 7 more
+```
+
+* I tried to find the root cause of the error but couldn't able to debug even after trying various combinations and techniques.
+* An alternative of the function jsonpedia_convert(), which uses jsonpedia live services can be used until the issue is resolved.
