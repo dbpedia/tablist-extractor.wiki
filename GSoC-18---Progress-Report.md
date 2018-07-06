@@ -62,7 +62,7 @@ Analysed the working of both the projects i.e, list-extractor and table-extracto
 * **[28-29 Jun]:** As suggested, the contents of domain_settings.py are displayed in tree-view format in GUI.
 * **[30 Jun-1 Jul]:** Made only property column editable instead of all fields. Renamed the file settings.py to staticValues.py as suggested. Also, mappings migrated from table_extractor project consists of some redundant mappings (mappings of the format "section_name+ontology"), which are removed.
 
-#### Week8 (2nd Jul - 8th Jul):
+#### Week8 (2nd Jul - 6th Jul):
 
 * Worked on the [issue](https://github.com/dbpedia/tablist-extractor/issues/2]) where it gives an error while executing the jsonpedia_wrapper.jar in jsonpedia_convert() of wikiParser.py line 323. Works well with java8 but throws an error with java9. The stack trace of the error is as follows:
 
