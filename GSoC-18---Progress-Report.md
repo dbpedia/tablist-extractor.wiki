@@ -64,7 +64,7 @@ Analysed the working of both the projects i.e, list-extractor and table-extracto
 
 #### Week8 (2nd Jul - 6th Jul):
 
-* Worked on the [issue](https://github.com/dbpedia/tablist-extractor/issues/2]) where it gives an error while executing the jsonpedia_wrapper.jar in jsonpedia_convert() of wikiParser.py line 323. Works well with java8 but throws an error with java9. The stack trace of the error is as follows:
+* Worked on the [issue](https://github.com/dbpedia/tablist-extractor/issues/2) where it gives an error while executing the jsonpedia_wrapper.jar in jsonpedia_convert() of wikiParser.py line 323. Works well with java8 but throws an error with java9. The stack trace of the error is as follows:
 
 ```
 Exception in thread "main" java.lang.NoClassDefFoundError: com/machinelinking/main/JSONpediaException
