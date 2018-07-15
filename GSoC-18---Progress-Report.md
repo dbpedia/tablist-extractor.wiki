@@ -62,7 +62,7 @@ Analysed the working of both the projects i.e, list-extractor and table-extracto
 * **[28-29 Jun]:** As suggested, the contents of domain_settings.py are displayed in tree-view format in GUI.
 * **[30 Jun-1 Jul]:** Made only property column editable instead of all fields. Renamed the file settings.py to staticValues.py as suggested. Also, mappings migrated from table_extractor project consists of some redundant mappings (mappings of the format "section_name+ontology"), which are removed.
 
-#### Week8 (2nd Jul - 6th Jul):
+#### Week8 (2nd Jul - 8th Jul):
 
 * Worked on the [issue](https://github.com/dbpedia/tablist-extractor/issues/2) where it gives an error while executing the jsonpedia_wrapper.jar in jsonpedia_convert() of wikiParser.py line 323. Works well with java8 but throws an error with java9. The stack trace of the error is as follows:
 
@@ -84,3 +84,10 @@ Caused by: java.lang.ClassNotFoundException: com.machinelinking.main.JSONpediaEx
 
 * I tried to find the root cause of the error but couldn't able to debug even after trying various combinations and techniques.
 * An alternative of the function jsonpedia_convert(), which uses jsonpedia live services can be used until the issue is resolved.
+
+#### Week9 (9th Jul - 15th Jul):
+
+* There were both space and tab indentations in the code. Changed the entire project to space indentation to maintain consistency.
+* Did additional validation in GUI.
+* In GUI, during extraction of a resource after completion of a different resource gives combined mappings in the UI. That is due to the file (domain_settings.py) cache present. So, I had to invalidate the previous cache to get only the current resource values.
+* Added tips in the Utilities tab of the GUI for better understanding to the user.
