@@ -91,3 +91,7 @@ Caused by: java.lang.ClassNotFoundException: com.machinelinking.main.JSONpediaEx
 * Did additional validation in GUI.
 * In GUI, during extraction of a resource after completion of a different resource gives combined mappings in the UI. That is due to the file (domain_settings.py) cache present. So, I had to invalidate the previous cache to get only the current resource values.
 * Added tips in the Utilities tab of the GUI for better understanding to the user.
+
+#### Week10 (16th Jul - 22nd Jul):
+
+* Added comments in the project modules.
