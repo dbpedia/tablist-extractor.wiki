@@ -95,3 +95,9 @@ Caused by: java.lang.ClassNotFoundException: com.machinelinking.main.JSONpediaEx
 #### Week10 (16th Jul - 22nd Jul):
 
 * Added comments in the project modules.
+
+#### Week11 (23rd Jul - 29nd Jul):
+
+* completed commenting the code.
+* added checkbox to select either list/table extractor or both.
+* migrated extractor code to python3 (will commit after the whole porting completes).
