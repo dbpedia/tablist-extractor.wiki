@@ -77,6 +77,16 @@ The above command creates a .ttl file for the respective resources in the `Extra
 
 A GUI is developed which helps the user extract triples in a simpler way. It also contains some utility functions helpful for the extraction process, which are further discussed below.
 
+![](https://github.com/dbpedia/tablist-extractor/wiki/images/Extractor_GUI.jpg)
+
+* **Step 1 :**
+
+* **Step 2 :**
+
+* **Step 3 :**
+
+![](https://github.com/dbpedia/tablist-extractor/wiki/images/Utilities_GUI.jpg)
+
 ### Notes
 
 * If everything goes well, three files are created in `/Extracted` folder : two log file (one for domainExplorer and one for domainExtractor) and a .ttl file containing the serialized rdf data set.
