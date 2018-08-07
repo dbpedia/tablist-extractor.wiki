@@ -77,16 +77,27 @@ The above command creates a .ttl file for the respective resources in the `Extra
 
 A GUI is developed which helps the user extract triples in a simpler way. It also contains some utility functions helpful for the extraction process, which are further discussed below.
 
+#### Extraction
+
 ![](https://github.com/dbpedia/tablist-extractor/wiki/images/Extractor_GUI.jpg)
 
-* **Step 1 :**
+* **Step 1 :** Initially we have to provide resource/domain name, collect mode, language and checkbox to specify to extract tables and/or lists data. Then on clicking the `Explore` button, domain is explored and the corresponding sections/headers of tables/lists are shown in the right panel with their respective ontology mappings.
 
-* **Step 2 :**
+* **Step 2 :** Now, we can edit the ontology mappings of the section/headers and save them.
 
-* **Step 3 :**
+* **Step 3 :** Finally, on clicking `Extract Triples`, mappings edited in the above step gets updated in the main dictionary and then the triples are generated and stored in a .ttl file. 
+
+#### Utilities
 
 ![](https://github.com/dbpedia/tablist-extractor/wiki/images/Utilities_GUI.jpg)
 
+* In `Add/Edit Mappers` section, we can select a mapper from the list and we get the all the information regarding the mapper such as list headers, table sections, ontology mappings etc,. Basically the contents of custom_mappers.json of that mapper. You can edit the existing mappers and click `Save` button to update. If we want to add a new mapper, you just write a new mapper name in the `Mapper Name` field and fill all the fields required below and click `Save` button.
+
+* In `Add/Edit Domain` section, select a domain from the list and we get all the mappers associated with the domain. We can edit the mappers associated with it and click `Save` button to update.
+
+* In `Check Existence of Ontology` section, we can check if a given word is a valid Dbpedia ontology or not.
+
+* In `List of Resources in a Domain` section, we can get all the resources associated with that domain. 
 ### Notes
 
 * If everything goes well, three files are created in `/Extracted` folder : two log file (one for domainExplorer and one for domainExtractor) and a .ttl file containing the serialized rdf data set.
