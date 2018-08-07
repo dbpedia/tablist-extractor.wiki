@@ -47,6 +47,12 @@ In this phase, the program will analyze the tables, lists information present in
 
     * a two-letter prefix corresponding to the desired language of Wikipedia pages and SPARQL endpoint to be queried.
 
+* Arguments to specify what data to be extracted. Default values are true.
+
+    * `-t`: a boolean which mentions if tables data are to be extracted or not. Default value is "true".
+
+    * `-l`: a boolean which mentions if lists data are to be extracted or not. Default value is "true".
+
 By running the above command, the mappings required for creating triples are stored in `domain_settings.py` file of `domain_explorer` directory. `domain_settings.py` contains all sections and headers found in exploration of the domain. You will observe a dictionary structure and some fields that have to be filled.
 
 * Next step is to fill `domain_settings.py`. Remember that you are writing mapping rules, so you are making an association between a table's/list's header (or sections) with a dbpedia ontology property.
@@ -66,6 +72,10 @@ The above command creates a .ttl file for the respective resources in the `Extra
 * `python domainExplorer.py s Kobe_Bryant en`
 
 * `python domainExplorer.py s William_Gibson en`
+
+### GUI
+
+A GUI is developed which helps the user extract triples in a simpler way. It also contains some utility functions helpful for the extraction process, which are further discussed below.
 
 ### Notes
 
@@ -89,5 +99,6 @@ Link : [JCommander](https://github.com/cbeust/jcommander)
 
 * **[RDFlib](http://rdflib.readthedocs.io/en/stable/gettingstarted.html)** (v. >= 4.2) 
 * **[lxml library](http://lxml.de/lxmlhtml.html)** (v. 3.6)
-* Python 2.7
+* **[PyQt5](http://pyqt.sourceforge.net/Docs/PyQt5/)**
+* Python 3, Java 1.8
 * Stable internet connection
