@@ -98,6 +98,20 @@ Caused by: java.lang.ClassNotFoundException: com.machinelinking.main.JSONpediaEx
 
 #### Week11 (23rd Jul - 29nd Jul):
 
-* completed commenting the code.
-* added checkbox to select either list/table extractor or both.
-* migrated extractor code to python3 (will commit after the whole porting completes).
+* Completed commenting the code.
+* Added checkbox to select either list/table extractor or both.
+* Migrated extractor code to python3 (will commit after the whole porting completes).
+
+#### Week12 (30th Jul - 5th Aug):
+
+* Migrated the whole project to python 3 and PyQt5.
+* Generating proper report after each phase.
+* Updated readme and wiki.
+* Wikipedia changed the tables structure and so the htmltableparser was modified so that it can extract data from
+  the new format.
+
+#### Week13 (6th Aug - 12th Aug):
+
+* Fixed minor bugs in the project.
+* Added new domain `BasketballPlayer` to the domains list and its appropriate mappers.
+* Generated sample dataset for `BasketballPlayer`.
