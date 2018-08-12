@@ -115,3 +115,58 @@ Caused by: java.lang.ClassNotFoundException: com.machinelinking.main.JSONpediaEx
 * Fixed minor bugs in the project.
 * Added new domain `BasketballPlayer` to the domains list and its appropriate mappers.
 * Generated sample dataset for `BasketballPlayer`.
+
+## Results
+
+Following are the results obtained from extracting data from `BasketballPlayer` domain. During extraction 25 resources were taken into consideration.
+
+```
+REPORT:
+           Total # resources analyzed: 25
+           Total # tables found : 25
+           Total # tables analyzed : 25
+           Total # of table rows extracted: 236
+           Total # of table data cells extracted : 1207
+           Total # of exceptions extracting table's data : 0
+           Total # of 'header not resolved' errors : 0
+           Total # of 'no headers' errors : 3
+           Total # of list sections found : 21
+           Total # of 'no mapping rule' errors for section : 6
+           Total # of 'no mapping rule' errors for headers : 34
+           Total # of data cells extracted that needs to be mapped: 1207
+           Total # of table's rows triples serialized : 198
+           Total # of table's cells triples serialized : 990
+           Total # of triples serialized : 1188
+           Percentage of table mapping effectiveness  : 0.820
+           Total # of lists elements found : 229
+           Total # of list elements extracted : 138
+           Percentage of list mapping effectiveness  : 0.603
+```
+
+## Challenges
+
+* All the list mappers present in mapping_rules.py are not completely migrated to the new fused dictionary format (custom_mappers.json). Some are yet to be converted such as `HONORS`, `FILMOGRAPHY` etc.
+
+* The ontology mappings shown in `domain_settings.py` file are obtained from searching only in `custom_mappers.json`. Some ontology mappings related to lists are left behind in `mapping_rules.py` (list's old dictionary). But during the extraction phase, ontology mappings are searched from both the dictionaries.
+
+* Present project works only on java 1.8 version. For more details refer this [issue](https://github.com/dbpedia/tablist-extractor/issues/2)  
+
+## Future Work
+
+* Improving the GUI so that users can easily extract the triples from the resources.
+
+* Support for more languages and domains by exploring new domains and adding their corresponding mapper functions/ontology mappings so that more data can be extracted.
+
+* Improving the list parser and table parser so as to extract more information from the wiki pages.
+
+## Progress
+
+Progress pages of both list and table extractor projects can be found below:
+ *  [GSoC 2017 table-extractor progress page](https://github.com/dbpedia/table-extractor/wiki/GSoC-2017:-Luca-Virgili-progress)
+ *  [GSoC 2016 table-extractor progress page](https://github.com/dbpedia/extraction-framework/wiki/GSoC_2016_Progress_Simone "Progress")
+ *  [GSoC 2017 list-extractor progress page](https://github.com/dbpedia/list-extractor/wiki/GSoC-2017:-Krishanu-Konar-progress)
+ *  [GSoC 2016 list-extractor progress page](https://github.com/dbpedia/extraction-framework/wiki/GSoC_2016_Progress_Federica)
+## Mentors
+
+* Luca Virgili
+* Krishanu Konar
