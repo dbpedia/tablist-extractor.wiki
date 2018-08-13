@@ -113,12 +113,12 @@ Caused by: java.lang.ClassNotFoundException: com.machinelinking.main.JSONpediaEx
 #### Week13 (6th Aug - 12th Aug):
 
 * Fixed minor bugs in the project.
-* Added new domain `BasketballPlayer` to the domains list and its appropriate mappers.
-* Generated sample dataset for `BasketballPlayer`.
+* Added new domain `BaseballPlayer` to the domains list and its appropriate mappers.
+* Generated sample dataset for `BaseballPlayer`.
 
 ## Results
 
-Following are the results obtained from extracting data from `BasketballPlayer` domain. During extraction 25 resources were taken into consideration.
+Following are the results obtained from extracting data from `BaseballPlayer` domain. During extraction 25 resources were taken into consideration.
 
 ```
 REPORT:
@@ -153,8 +153,6 @@ REPORT:
 
 ## Future Work
 
-* Improving the GUI so that users can easily extract the triples from the resources.
-
 * Support for more languages and domains by exploring new domains and adding their corresponding mapper functions/ontology mappings so that more data can be extracted.
 
 * Improving the list parser and table parser so as to extract more information from the wiki pages.
@@ -168,5 +166,5 @@ Progress pages of both list and table extractor projects can be found below:
  *  [GSoC 2016 list-extractor progress page](https://github.com/dbpedia/extraction-framework/wiki/GSoC_2016_Progress_Federica)
 ## Mentors
 
-* Luca Virgili
-* Krishanu Konar
+* [Luca Virgili](https://github.com/lucav48)
+* [Krishanu Konar](https://github.com/krishh-konar)
